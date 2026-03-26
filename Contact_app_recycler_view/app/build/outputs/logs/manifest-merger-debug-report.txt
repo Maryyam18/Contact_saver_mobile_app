@@ -1,0 +1,311 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:2:1-31:12
+INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:2:1-31:12
+INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:2:1-31:12
+INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:2:1-31:12
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0c6754e3b9760ced0f15935935608769\workspace\transformed\material-1.13.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\62e01f2cb3a9ad932c75eb50ff0875cc\workspace\transformed\constraintlayout-2.2.1\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\5f08497dbede81acfea2e37d8c92d994\workspace\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\2ae7703ab9db85c9ddb2b7c028270df3\workspace\transformed\appcompat-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c1a4eab8c140089c41455acd149ec9e4\workspace\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8f95753795511f26724b56cf6fcecece\workspace\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d69a7d59c7ba8a93a82aca09b9d434f2\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.12.4] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d4ae6ca8df6edf561a306a8b10ba79ac\workspace\transformed\activity-1.12.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\fcfa9a2f966a2dbea5e508c24c183628\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8aadc0eb6489a37c976a87ee6653c4ef\workspace\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d8608ee86088f5e4960b10199e383e23\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c91a1b9e81baefd0db26777b62efe4de\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\601f8756b6b7f22c6d013945e97ee3ff\workspace\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f5f430bf62194efcbb5d7453273cbb16\workspace\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f12590d8e614e060a05b6d3794bfc4a9\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c264b4071835385346a1d170299a2099\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\b6b44c0825ae2a2f661224ebf67bea57\workspace\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\09aa393ea7745b60df0dcd003ebc9026\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\977d172e884921e7de8ed00eb7019009\workspace\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f2b1c45d1856f1638176591809e2a98e\workspace\transformed\graphics-shapes-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f1fea923e7c52125649b41af02c0729d\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31574af6b7a2606f6b6e55d4694d9fd3\workspace\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\bbc4d213131ec3449c63d935e62d1602\workspace\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\9c2d5a022fd05cad5b9eabf73e280a77\workspace\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\2e2c2b23932006523e45b13061d1f82e\workspace\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\38df835d917efa3d77f424c7d59fb91b\workspace\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\3d057fd3148b6337ecaa325ffbd60340\workspace\transformed\core-ktx-1.17.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\5db5a2724f93b162a083a8f17c17fbe3\workspace\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\1e69eb9319bf215af543a33bc17888bf\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\699589d38b6baae4bf7eaa42788fcbdf\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8c55099d8bec8c2a1700d010fe0a8030\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\9fe8f83f7b9b6ad813ea2f30e60cbf61\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\6fd0e8187087b286d04acff01e4c4d34\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31b6cecc05a97e74cefca045b778dcb0\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\a673cef02bc8a2c66c0a8d3215a6a8d0\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\52800116f54edd5392f87cb9e3484a2b\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0bc6bcf9f5556754404c2184afccd55c\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c5654d706c58a9bcee406726d723ee0c\workspace\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.READ_CONTACTS
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:4:5-72
+	android:name
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:4:22-69
+application
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:5:5-29:19
+INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:5:5-29:19
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0c6754e3b9760ced0f15935935608769\workspace\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0c6754e3b9760ced0f15935935608769\workspace\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\62e01f2cb3a9ad932c75eb50ff0875cc\workspace\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\62e01f2cb3a9ad932c75eb50ff0875cc\workspace\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8c55099d8bec8c2a1700d010fe0a8030\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8c55099d8bec8c2a1700d010fe0a8030\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31b6cecc05a97e74cefca045b778dcb0\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31b6cecc05a97e74cefca045b778dcb0\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:13:9-63
+	android:dataExtractionRules
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:7:9-65
+activity#com.example.contact_app_recycler_view.dialog_edit_item
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:14:9-16:40
+	android:exported
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:16:13-37
+	android:name
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:15:13-45
+activity#com.example.contact_app_recycler_view.item_contact
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:17:9-19:40
+	android:exported
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:19:13-37
+	android:name
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:18:13-41
+activity#com.example.contact_app_recycler_view.MainActivity
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:20:9-28:20
+	android:exported
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:22:13-36
+	android:name
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:21:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:23:13-27:29
+action#android.intent.action.MAIN
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:24:17-69
+	android:name
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:26:17-77
+	android:name
+		ADDED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml:26:27-74
+uses-sdk
+INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0c6754e3b9760ced0f15935935608769\workspace\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0c6754e3b9760ced0f15935935608769\workspace\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\62e01f2cb3a9ad932c75eb50ff0875cc\workspace\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\62e01f2cb3a9ad932c75eb50ff0875cc\workspace\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\5f08497dbede81acfea2e37d8c92d994\workspace\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\5f08497dbede81acfea2e37d8c92d994\workspace\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\2ae7703ab9db85c9ddb2b7c028270df3\workspace\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\2ae7703ab9db85c9ddb2b7c028270df3\workspace\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c1a4eab8c140089c41455acd149ec9e4\workspace\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c1a4eab8c140089c41455acd149ec9e4\workspace\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8f95753795511f26724b56cf6fcecece\workspace\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8f95753795511f26724b56cf6fcecece\workspace\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d69a7d59c7ba8a93a82aca09b9d434f2\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d69a7d59c7ba8a93a82aca09b9d434f2\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.12.4] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d4ae6ca8df6edf561a306a8b10ba79ac\workspace\transformed\activity-1.12.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.12.4] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d4ae6ca8df6edf561a306a8b10ba79ac\workspace\transformed\activity-1.12.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\fcfa9a2f966a2dbea5e508c24c183628\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\fcfa9a2f966a2dbea5e508c24c183628\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8aadc0eb6489a37c976a87ee6653c4ef\workspace\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8aadc0eb6489a37c976a87ee6653c4ef\workspace\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d8608ee86088f5e4960b10199e383e23\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\d8608ee86088f5e4960b10199e383e23\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c91a1b9e81baefd0db26777b62efe4de\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c91a1b9e81baefd0db26777b62efe4de\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\601f8756b6b7f22c6d013945e97ee3ff\workspace\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\601f8756b6b7f22c6d013945e97ee3ff\workspace\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f5f430bf62194efcbb5d7453273cbb16\workspace\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f5f430bf62194efcbb5d7453273cbb16\workspace\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f12590d8e614e060a05b6d3794bfc4a9\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f12590d8e614e060a05b6d3794bfc4a9\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c264b4071835385346a1d170299a2099\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c264b4071835385346a1d170299a2099\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\b6b44c0825ae2a2f661224ebf67bea57\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\b6b44c0825ae2a2f661224ebf67bea57\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\09aa393ea7745b60df0dcd003ebc9026\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\09aa393ea7745b60df0dcd003ebc9026\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\977d172e884921e7de8ed00eb7019009\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\977d172e884921e7de8ed00eb7019009\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f2b1c45d1856f1638176591809e2a98e\workspace\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f2b1c45d1856f1638176591809e2a98e\workspace\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f1fea923e7c52125649b41af02c0729d\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\f1fea923e7c52125649b41af02c0729d\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31574af6b7a2606f6b6e55d4694d9fd3\workspace\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31574af6b7a2606f6b6e55d4694d9fd3\workspace\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\bbc4d213131ec3449c63d935e62d1602\workspace\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\bbc4d213131ec3449c63d935e62d1602\workspace\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\9c2d5a022fd05cad5b9eabf73e280a77\workspace\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\9c2d5a022fd05cad5b9eabf73e280a77\workspace\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\2e2c2b23932006523e45b13061d1f82e\workspace\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\2e2c2b23932006523e45b13061d1f82e\workspace\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\38df835d917efa3d77f424c7d59fb91b\workspace\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\38df835d917efa3d77f424c7d59fb91b\workspace\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\3d057fd3148b6337ecaa325ffbd60340\workspace\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\3d057fd3148b6337ecaa325ffbd60340\workspace\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\5db5a2724f93b162a083a8f17c17fbe3\workspace\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\5db5a2724f93b162a083a8f17c17fbe3\workspace\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\1e69eb9319bf215af543a33bc17888bf\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\1e69eb9319bf215af543a33bc17888bf\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\699589d38b6baae4bf7eaa42788fcbdf\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\699589d38b6baae4bf7eaa42788fcbdf\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8c55099d8bec8c2a1700d010fe0a8030\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\8c55099d8bec8c2a1700d010fe0a8030\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\9fe8f83f7b9b6ad813ea2f30e60cbf61\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\9fe8f83f7b9b6ad813ea2f30e60cbf61\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\6fd0e8187087b286d04acff01e4c4d34\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\6fd0e8187087b286d04acff01e4c4d34\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31b6cecc05a97e74cefca045b778dcb0\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31b6cecc05a97e74cefca045b778dcb0\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\a673cef02bc8a2c66c0a8d3215a6a8d0\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\a673cef02bc8a2c66c0a8d3215a6a8d0\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\52800116f54edd5392f87cb9e3484a2b\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\52800116f54edd5392f87cb9e3484a2b\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0bc6bcf9f5556754404c2184afccd55c\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\0bc6bcf9f5556754404c2184afccd55c\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c5654d706c58a9bcee406726d723ee0c\workspace\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\c5654d706c58a9bcee406726d723ee0c\workspace\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\MAD ASSIGNMENT\Contact_app_recycler_view\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31b6cecc05a97e74cefca045b778dcb0\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\31b6cecc05a97e74cefca045b778dcb0\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f1eb7b75529e6226b44ae47c11dc751\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+permission#com.example.contact_app_recycler_view.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.contact_app_recycler_view.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\ef77885a6172e5640cf5a54cb300f16b\workspace\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\7f121473a0f6446934a112e96ed23570\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lenovo\.gradle\caches\9.1.0\transforms\e199448d3dbe9c3e9a663d624254d34c\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

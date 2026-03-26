@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Contact_app_recycler_view</string>
+    <style name="Base.Theme.Contact_app_recycler_view" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.Contact_app_recycler_view" parent="Base.Theme.Contact_app_recycler_view"/>
+</resources>
